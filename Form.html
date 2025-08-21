@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+   <link rel="stylesheet" href="Form.css">
+</head>
+<body>
+   <div class="container">
+    <!-- Left side content -->
+        <div class="side">
+            <div class="side-content">
+                <h1>University Admission Form</h1>
+                <p>Complete your admission process in 4 simple steps</p>
+                <div style="margin-top: 30px;">
+                   <img src="/images/Register.png" alt="Profile">
+                </div>
+            </div>
+        </div>
+        <!-- Right Side Content -->
+        <div class="form-content">
+            <!-- Steps -->
+            <div class="progress-container">
+                <div class="progress-background"></div>
+                <div class="progress-bar" id="progress"></div>
+                <div class="step completed" id="step1">1</div>
+                <div class="step active" id="step2">2</div>
+                <div class="step" id="step3">3</div>
+                <div class="step" id="step4">4</div>
+            </div>
+            
+            <div class="form-container">
+                <form id="registration-form">
+                    <!-- Step 1 -->
+                    <div class="form-step active" id="step-1">
+                        <h2>Sign In Information</h2>
+                        <p class="login-link">Enter your account credentials</p>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email">
+                            <div class="error">Please enter a valid email address</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Create a password">
+                            <div class="error">Password must be at least 8 characters</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm Password</label>
+                            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password">
+                            <div class="error">Passwords do not match</div>
+                        </div>
+                        
+                        <div class="btn-group">
+                            <button type="button" class="next">Next</button>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+<div class="form-step" id="step-2">
+    <h2>Personal Information</h2>
+    <p class="login-link">Tell us about yourself</p>
+    
+    <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+        <div class="error">Please enter your full name</div>
+    </div>
+    
+    <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+        <div class="error">Please enter a valid phone number</div>
+    </div>
+    
+    <div class="form-group">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob">
+        <div class="error">Please enter your date of birth</div>
+    </div>
+    <div class="form-group">
+        <label>Gender</label>
+        <div>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+        </div>
+        <div class="error">Please select your gender</div>
+    </div>
+    <div class="form-group">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" placeholder="Enter your complete address" rows="3"></textarea>
+        <div class="error">Please enter your address</div>
+    </div>
+    
+    <div class="btn-group">
+        <button type="button" class="prev">Previous</button>
+        <button type="button" class="next">Next</button>
+    </div>
+</div>
+
+                   
+                    <!-- Step 3 -->
+                    <div class="form-step" id="step-3">
+                        <h2>Academic Information</h2>
+                        <p class="login-link">Details about your previous education</p>
+                        
+                        <div class="form-group">
+                            <label for="college-name">College/School Name</label>
+                            <input type="text" id="college-name" name="college-name" placeholder="Enter your college/school name">
+                            <div class="error">Please enter your college/school name</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="field-of-interest">Field of Interest</label>
+                            <select id="field-of-interest" name="field-of-interest">
+                                <option value="">Select your field of interest</option>
+                                <option value="fsc-medical">FSC Medical</option>
+                                <option value="fsc-engineering">FSC Engineering</option>
+                                <option value="ics">ICS</option>
+                                <option value="fa">FA</option>
+                                <option value="icom">I.Com</option>
+                                <option value="dae">DAE</option>
+                            </select>
+                            <div class="error">Please select your field of interest</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cgpa">CGPA / Percentage</label>
+                            <input type="number" id="cgpa" name="cgpa" placeholder="Enter your CGPA or %" step="0.01" min="0" max="100">
+                            <div class="error">Please enter a valid CGPA or percentage</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="graduation">Year of Graduation</label>
+                            <input type="number" id="graduation" name="graduation" placeholder="Enter graduation year" min="2010" max="2025">
+                            <div class="error">Please enter a valid graduation year</div>
+                        </div>
+                        
+                        <div class="btn-group">
+                            <button type="button" class="prev">Previous</button>
+                            <button type="button" class="next">Next</button>
+                        </div>
+                    </div>
+                    <!-- Step4 -->
+                    <div class="form-step" id="step-4">
+                        <h2>Department Selection</h2>
+                        <p class="login-link">Select your desired department and program</p>
+                        
+                        <div class="form-group">
+                            <label for="faculty">Faculty/School</label>
+                            <select id="faculty" name="faculty">
+                                <option value="">Select Faculty/School</option>
+                                <option value="engineering">Faculty of Engineering</option>
+                                <option value="sciences">Faculty of Natural Sciences</option>
+                                <option value="medical">Faculty of Medical Sciences</option>
+                                <option value="arts">Faculty of Arts & Social Sciences</option>
+                                <option value="business">Faculty of Business Administration</option>
+                                <option value="law">Faculty of Law</option>
+                            </select>
+                            <div class="error">Please select a faculty</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="department">Department</label>
+                            <select id="department" name="department">
+                                <option value="">Select Department</option>
+                                <option value="computer-science">Computer Science</option>
+                                <option value="electrical">Electrical Engineering</option>
+                                <option value="mechanical">Mechanical Engineering</option>
+                                <option value="civil">Civil Engineering</option>
+                                <option value="biology">Biological Sciences</option>
+                                <option value="chemistry">Chemistry</option>
+                                <option value="physics">Physics</option>
+                                <option value="mathematics">Mathematics</option>
+                                <option value="english">English</option>
+                                <option value="economics">Economics</option>
+                                <option value="psychology">Psychology</option>
+                                <option value="finance">Finance</option>
+                                <option value="marketing">Marketing</option>
+                            </select>
+                            <div class="error">Please select a department</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="program">Program</label>
+                            <select id="program" name="program">
+                                <option value="">Select Program</option>
+                                <option value="bs">Bachelor of Science (BS)</option>
+                                <option value="be">Bachelor of Engineering (BE)</option>
+                                <option value="ms">Master of Science (MS)</option>
+                                <option value="me">Master of Engineering (ME)</option>
+                                <option value="phd">PhD</option>
+                                <option value="mphi">MPhil</option>
+                            </select>
+                            <div class="error">Please select a program</option>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="semester">Preferred Starting Semester</label>
+                            <select id="semester" name="semester">
+                                <option value="">Select semester</option>
+                                <option value="fall">Fall Semester</option>
+                                <option value="spring">Spring Semester</option>
+                                <option value="summer">Summer Semester</option>
+                            </select>
+                            <div class="error">Please select preferred semester</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="additional-info">Additional Information</label>
+                            <textarea id="additional-info" name="additional-info" placeholder="Any additional information you want to share" rows="3"></textarea>
+                        </div>
+                        
+                        <div class="btn-group">
+                            <button type="button" class="prev">Previous</button>
+                            <button type="submit" class="submit">Submit Application</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="Form.js" >
+        
+    </script>
+</body>
+</html>
